@@ -91,6 +91,9 @@ We encourage looking at some of the tools that are still under development or ha
 #### Notes
 * [Android](https://github.com/aykit/MyOwnNotes) - OwnCloud Android app
 * [Android](https://github.com/stefan-niedermann/nextcloud-notes) - Nextcloud Android app
+* [OwnNotes](https://github.com/nks-hub/ownnotes) - Offline Nextcloud Notes client for Windows, macOS and Linux (Android and iOS in closed testing)
+#### Talk
+* [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls with several accounts; desktop builds and an Android APK on GitHub Releases, iOS through TestFlight invitations
 #### Nextcloud
 * [Android](https://github.com/nextcloud/android) - Nextcloud Android app
 * [ios](https://github.com/nextcloud/ios) - Nextcloud iOS app
