@@ -86,6 +86,7 @@ We encourage looking at some of the tools that are still under development or ha
 ## Misc /Plugins
 * [owncloud-web-migrator](https://github.com/nextcloud/owncloud-web-migrator) - Migrate from OC to NC
 * [php-static-scanner-instrumentalization](https://github.com/nextcloud/php-static-scanner-instrumentalization) - Instrumentalizes the NC PHP code to be scanned with static PHP source code scanners
+* [nks-talk-notify](https://github.com/nks-hub/nks-talk-notify) - Self-hosted push-v2 gateway that forwards Nextcloud Talk notifications to APNs and FCM, for clients whose push keys you control
 
 ## Nextcloud Applications
 #### Notes
@@ -93,7 +94,9 @@ We encourage looking at some of the tools that are still under development or ha
 * [Android](https://github.com/stefan-niedermann/nextcloud-notes) - Nextcloud Android app
 * [OwnNotes](https://github.com/nks-hub/ownnotes) - Offline Nextcloud Notes client for Windows, macOS and Linux (Android and iOS in closed testing)
 #### Talk
-* [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls with several accounts; desktop builds and an Android APK on GitHub Releases, iOS through TestFlight invitations
+* [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls with several accounts; iOS on the App Store, desktop builds and an Android APK on GitHub Releases
+#### Deck
+* [OwnDeck](https://github.com/nks-hub/owndeck) - Nextcloud Deck client for Android and iOS with offline work; no release yet, builds from source (*Under Development*)
 #### Nextcloud
 * [Android](https://github.com/nextcloud/android) - Nextcloud Android app
 * [ios](https://github.com/nextcloud/ios) - Nextcloud iOS app
