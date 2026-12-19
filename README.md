@@ -7,6 +7,7 @@ We encourage looking at some of the tools that are still under development or ha
 ## Apps
 ### Unofficial
 * [Afterlogic-nextcloud-connector](https://github.com/afterlogic/nextcloud-connector) - Intergration with Afterlogic webmail
+* [E-Invoice Inbox](https://github.com/nexthostingdotnet/erechnung) - Read incoming e-invoices (XRechnung, ZUGFeRD/Factur-X, Peppol UBL) as a readable invoice in NC
 * [Face-Recognition](https://github.com/matiasdelellis/facerecognition) - Face recognition software for NC
 * [nextcloud-keeweb](https://github.com/jhass/nextcloud-keeweb) - A KeePass password manager in NC
 * [nextcloud-paper](https://github.com/andreasjacobsen93/nextcloud-paper) - Instapaper clone for NC (*deprecated*)
@@ -19,6 +20,7 @@ We encourage looking at some of the tools that are still under development or ha
 * [searchlight](https://github.com/icewind1991/searchlight) - Fuzzy search for NC
 * [timetracker](https://github.com/jakobsack/timetracker) - A time tracker for nextcloud
 * [vinecellar](https://github.com/ChristophWurst/vinecellar) - A simple vine downloader for NC
+* [Whistleblowing](https://github.com/nexthostingdotnet/meldestelle) - Encrypted internal reporting channel for whistleblowers in NC (EU Directive 2019/1937)
 ##### Under Development / Updates Needed
 * [galleryplus](https://github.com/oparoz/galleryplus) - Extended gallery app for NC  (*Updates Needed*)
 * [mindmaps](https://github.com/splitt3r/mindmaps) - Mindmaps app for Nextcloud... (*Updates Needed /deprecated*)
