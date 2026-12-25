@@ -87,6 +87,9 @@ We encourage looking at some of the tools that are still under development or ha
 * [owncloud-web-migrator](https://github.com/nextcloud/owncloud-web-migrator) - Migrate from OC to NC
 * [php-static-scanner-instrumentalization](https://github.com/nextcloud/php-static-scanner-instrumentalization) - Instrumentalizes the NC PHP code to be scanned with static PHP source code scanners
 
+## Guides
+* [Nextcloud encryption at rest](https://www.priviy.com/en/blog/nextcloud-encryption-at-rest-2026) - What the server-side encryption app covers (file contents, not filenames), where the keys live, master key vs per-user keys, and its storage and performance cost
+
 ## Nextcloud Applications
 #### Notes
 * [Android](https://github.com/aykit/MyOwnNotes) - OwnCloud Android app
